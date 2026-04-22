@@ -1,0 +1,31 @@
+.fallingTextContainer {
+  display: inline-block;
+  overflow: hidden;
+  line-height: 1.2;
+}
+
+.word {
+  display: inline-block;
+  white-space: pre;
+}
+
+.char {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(-50px) rotateX(-90deg);
+  transform-origin: top center;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.6s ease;
+}
+
+.char.inView {
+  opacity: 1;
+  transform: translateY(0) rotateX(0deg);
+}
+
+.gradient {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
